@@ -1,8 +1,8 @@
 # 《無盡的未來》（Hatsumira -from the future undying-）繁體中文漢化補丁
 
-本專案為 Frontwing 作品 **《果つることなき未来ヨリ》（Hatsumira -from the future undying-）Steam 日文原版（已安裝[官方補丁](http://en.frontwing.jp/download/hatsumira/jp/) / `update00.int`）**之**繁體中文（zh-TW）**非官方漢化補丁，涵蓋完整劇情腳本、介面腳本、角色名稱表，以及 Windows 視窗選單與設定介面中文化。
+本專案為 Frontwing 作品 **《果つることなき未来ヨリ》（Hatsumira -from the future undying-）Steam 日文原版（已安裝[官方補丁](http://en.frontwing.jp/download/hatsumira/jp/) ）**之**繁體中文（zh-TW）**非官方漢化補丁，涵蓋完整劇情腳本、介面腳本、角色名稱表，以及 Windows 視窗選單與設定介面中文化。
 
-> **適用版本**：本補丁以**日文原版安裝檔案並已套用[官方補丁](http://en.frontwing.jp/download/hatsumira/jp/)）**為基礎製作；請確認遊戲目錄內已有官方補丁後再覆蓋本漢化檔案。
+> **適用版本**：本補丁以**日文原版安裝檔案並已套用[官方補丁](http://en.frontwing.jp/download/hatsumira/jp/)**為基礎製作；請確認遊戲目錄內已有官方補丁後再覆蓋本漢化檔案。
 
 ---
 
